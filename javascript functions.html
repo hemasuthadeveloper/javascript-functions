@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Functions</title>
+</head>
+<body>
+    <h1> 1.Create a function that prints "Hello, World!".  </h1>
+    <script>
+        
+        // 1.Create a function that prints "Hello, World!".  
+           function sayHello() {
+               console.log("Hello, World!");
+               document.write("Hello, World!"+"<hr>");
+          } 
+         sayHello(); 
+    </script>
+    <h2>2.Write a function that takes a number and returns its cube.</h2>
+    <script>
+        function getCube(num) {
+            return num * num * num;
+         }
+
+              console.log(getCube(3));  
+              document.write("Cube of 3 is: " + getCube(3) + "<hr>");
+
+    </script>
+    <h1>3.Write a function to check if a number is even or odd.  </h1>
+    <script>
+        function checkEvenOdd(num) {
+             if (num % 2 === 0) {
+                return num + " is Even";
+            } else {
+                return num + " is Odd";
+            }
+        }
+        console.log(checkEvenOdd(7));  
+        document.write(checkEvenOdd(7) + "<hr>");
+    </script>
+    <h1>4.Write a function to find the factorial of a number.</h1>
+    <script>
+             function factorial(n) {
+                let result = 1;
+               for (let i = 1; i <= n; i++) {
+                   result *= i;
+               }
+               return result;
+            }
+          console.log(factorial(5));  
+          document.write("Factorial of 5 is: " + factorial(5) + "<hr>");
+    </script>
+    <h1>5.Create a function to return the sum of two numbers.</h1>
+    <script>
+        function getSum(a, b) {
+          return a + b;
+        }
+
+           console.log(getSum(5, 7));  
+          document.write("Sum of 5 and 7 is: " + getSum(5, 7) + "<hr>");
+    </script>
+    <h1>6.Write a function that returns the largest of three numbers.</h1>
+    <script>
+        function largestOfThree(a, b, c) {
+               if (a >= b && a >= c) {
+                   return a;
+               } else if (b >= a && b >= c) {
+                   return b;
+              } else {
+                 return c;
+              }
+          }
+         console.log(largestOfThree(10, 25, 15));
+         document.write("Largest number is: " + largestOfThree(10, 25, 15) + "<hr>");
+
+    </script>
+    <h1>7.Write a function that checks if a string is a palindrome.</h1>
+    <script>
+         function isPalindrome(str) {
+        let reversed = str.split("").reverse().join("");
+            return str === reversed;
+       }
+       console.log(isPalindrome("madam"));  
+       document.write("Is  a palindrome? " + isPalindrome("madam") + "<hr>");
+
+    </script>
+    <h1>8.Create a function to convert Celsius to Fahrenheit. </h1>
+    <script>
+        function celsiusToFahrenheit(celsius) {
+             let fahrenheit = (celsius * 9/5) + 32;
+              return fahrenheit;
+            }
+           let c = 30;
+           let f = celsiusToFahrenheit(c);
+           document.write("Fahrenheit: " + f);
+    </script>
+    <h1>9.Write a function to calculate the simple interest.  </h1>
+    <script>
+        function simpleInterest(principal, rate, time) {
+             let interest = (principal * rate * time) / 100;
+             return interest;
+          }
+          let si = simpleInterest(1000, 5, 2);
+          document.write("Simple Interest: " + si +"<hr>");
+    </script>
+    <h1>10.Create a function that reverses an array.  </h1>
+    <script>
+           function reverseArray(arr) {
+              let reversed = [];
+              for (let i = arr.length - 1; i >= 0; i--) {
+                  reversed.push(arr[i]);
+               }
+             return reversed;
+           }
+          let numbers = [1, 2, 3, 4, 5];
+          let result = reverseArray(numbers);
+          document.write(result);  
+    </script>
+<h1>11.Write a function that counts the number of vowels in a string.  </h1>
+<script>
+function countVowels(str) {
+    let count = 0;
+    let vowels = "aeiouAEIOU"; // includes uppercase and lowercase vowels
+    for (let i = 0; i < str.length; i++) {
+        if (vowels.indexOf(str[i]) !== -1) {
+            count++;
+        }
+    }
+    return count;
+}
+let text = "Hello World";
+let vowelCount = countVowels(text);
+document.write("Number of vowels: " + vowelCount);  
+</script>
+<h1>12.Write an arrow function that doubles each number in an array. </h1>
+<script>
+    const doubleArray = (arr) => arr.map(num => num * 2);
+        let number = [1, 2, 3, 4, 5];
+        let doubled = doubleArray(number);
+        document.write(doubled);  
+
+</script>
+<h1>13.Create a function that takes a callback and calls it.</h1>
+<script>
+    function executeCallback(callback) {
+    callback();
+}
+function sayHello() {
+    document.write("Hello, World!");
+}
+executeCallback(sayHello);
+</script>
+<h1>14.Create a function to find the maximum of three numbers</h1>
+<script>
+    function maxOfThree(a, b, c) {
+    if (a >= b && a >= c) {
+        return a;
+    } else if (b >= a && b >= c) {
+        return b;
+    } else {
+        return c;
+    }
+}
+console.log(maxOfThree(5, 9, 3));  
+console.log(maxOfThree(12, 7, 12)); 
+document.write(maxOfThree(5, 9, 3));
+</script>
+<h1>15.Write a function that checks if a string is a palindrome</h1>
+<script>
+function isPalindrome(str) {
+    str = str.toLowerCase().replace(/[^a-z0-9]/g, '');
+    const reversed = str.split('').reverse().join('');
+    return str === reversed;
+}
+
+// Example usage with document.write
+document.write("Racecar: " + isPalindrome("Racecar") + "<br>");
+document.write("Hello: " + isPalindrome("Hello") + "<br>");
+</script>
+
+<h1>16.Create a function to calculate the area of a circle</h1>
+<script>
+    function circleArea(radius) {
+    return Math.PI * radius * radius;
+}
+
+document.write("Area of circle with radius 5: " + circleArea(5) + "<br>");
+document.write("Area of circle with radius 10: " + circleArea(10) + "<br>");
+</script>
+<h1>17.Write a function that capitalizes the first letter of each word in a sentence</h1>
+<script>
+function capitalizeWords(sentence) {
+    let words = sentence.split(' ');
+    for (let i = 0; i < words.length; i++) {
+        if (words[i].length > 0) {
+            words[i] = words[i][0].toUpperCase() + words[i].substr(1).toLowerCase();
+        }
+    }
+    return words.join(' ');
+}
+document.write(capitalizeWords("hello world, this is chatgpt") + "<br>");
+document.write(capitalizeWords("javascript is fun") + "<br>");
+</script>
+<h1>18.Create a function that returns the reverse of a string</h1>
+<script>
+    function reverseString(str) {
+    return str.split('').reverse().join('');
+}
+document.write(reverseString("Hello World") + "<br>");
+document.write(reverseString("JavaScript") + "<br>");
+document.write(reverseString("ChatGPT") + "<br>");
+
+</script>
+<h1>19.Create a function that counts vowels and consonants in a string</h1>
+<script>
+    function countVowelsConsonants(str) {
+    str = str.toLowerCase(); 
+    let vowels = 0;
+    let consonants = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        let char = str[i];
+        if (char >= 'a' && char <= 'z') {
+            if ("aeiou".includes(char)) {
+                vowels++;
+            } else {
+                consonants++;
+            }
+        }
+    }
+    return { vowels, consonants };
+}
+let result1 = countVowelsConsonants("Hello World");
+document.write("Hello World → Vowels: " + result1.vowels + ", Consonants: " + result1.consonants + "<br>");
+
+let result2 = countVowelsConsonants("JavaScript is fun");
+document.write("JavaScript is fun → Vowels: " + result2.vowels + ", Consonants: " + result2.consonants + "<br>");
+
+</script>
+<h1>20.Write a function to check if a number is prime or not</h1>
+<script>
+function isPrime(num) {
+    if (num <= 1) {
+        return false; 
+    }
+    for (let i = 2; i <= Math.sqrt(num); i++) {
+        if (num % i === 0) {
+            return false; 
+        }
+    }
+    return true;
+}
+let number1 = 7;
+document.write(number1 + " is prime? " + isPrime(number1) + "<br>");
+
+let number2 = 10;
+document.write(number2 + " is prime? " + isPrime(number2) + "<br>");
+
+let number3 = 13;
+document.write(number3 + " is prime? " + isPrime(number3) + "<br>");
+
+</script>
+
+    
+</body>
+</html>
